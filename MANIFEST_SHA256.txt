@@ -1,0 +1,4 @@
+# MANIFEST_SHA256.txt  Project Nostalgia 分卷器 2026-12-27 03:49:58  哈希<Tab>文件名
+88df86ee351634f712278faad536454cae533b69cba0fbf58c00e71fa507e496	C_r1246e_V166c_patch.zip.part01of02
+6500a3ea411be3d87570613345f0fe82865bec8cd5d3b3ffcbe598e5b536ab8a	C_r1246e_V166c_patch.zip.part02of02
+#whole	9184e863bf0d3c55acd40d51b204a89413db5f461045d64e167ff442ad88ccd5	C_r1246e_V166c_patch.zip	32413135	2
